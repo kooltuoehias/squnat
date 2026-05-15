@@ -1,0 +1,62 @@
+isin,yahoo_ticker,name,tier,tradeable
+SE0000115446,VOLV-B.ST,Volvo B,large,yes
+SE0000148884,HM-B.ST,H&M B,large,yes
+SE0000667925,LM-ERIC-B.ST,Ericsson B,large,yes
+SE0000310336,SAND.ST,Sandvik,large,yes
+SE0000163594,ATCO-B.ST,Atlas Copco B,large,yes
+SE0011166610,ATCO-A.ST,Atlas Copco A,large,yes
+SE0000103814,INVE-B.ST,Investor B,large,yes
+SE0015811559,INVE-A.ST,Investor A,large,yes
+SE0007100599,SEB-A.ST,SEB A,large,yes
+SE0000148755,SHB-A.ST,Handelsbanken A,large,yes
+SE0000242455,SWED-A.ST,Swedbank A,large,yes
+SE0000427361,NDA-SE.ST,Nordea,large,yes
+SE0000170437,ASSA-B.ST,Assa Abloy B,large,yes
+SE0007100581,EQT.ST,EQT,large,yes
+SE0000108656,ALFA.ST,Alfa Laval,large,yes
+SE0007100649,GETI-B.ST,Getinge B,large,yes
+SE0000202624,SKF-B.ST,SKF B,large,yes
+SE0000314312,SCA-B.ST,SCA B,large,yes
+SE0011166933,ESSITY-B.ST,Essity B,large,yes
+SE0000625888,SECU-B.ST,Securitas B,large,yes
+SE0000164453,TELIA.ST,Telia,large,yes
+SE0007074281,TEL2-B.ST,Tele2 B,large,yes
+SE0014808870,EVO.ST,Evolution,large,yes
+SE0000122467,ELUX-B.ST,Electrolux B,large,yes
+SE0000379190,SAAB-B.ST,Saab B,large,yes
+SE0000111842,BOL.ST,Boliden,large,yes
+SE0000170452,LATO-B.ST,Latour B,large,yes
+SE0000108839,KINV-B.ST,Kinnevik B,large,yes
+SE0000310790,HEXA-B.ST,Hexagon B,large,yes
+SE0000412371,EPI-A.ST,Epiroc A,large,yes
+SE0015658109,EPI-B.ST,Epiroc B,large,yes
+SE0007871645,INDU-A.ST,Industrivarden A,large,yes
+SE0007871652,INDU-C.ST,Industrivarden C,large,yes
+SE0000812477,SCA-A.ST,SCA A,large,yes
+SE0014401019,SBB-B.ST,SBB B,large,yes
+SE0007100581,LIFCO-B.ST,Lifco B,large,yes
+SE0014684528,EMBRAC-B.ST,Embracer B,large,yes
+SE0017832488,TRUE-B.ST,Truecaller B,large,yes
+SE0017767612,VOLCAR-B.ST,Volvo Car B,large,yes
+SE0006789006,NIBE-B.ST,NIBE Industrier B,large,yes
+SE0000936478,AAK.ST,AAK,large,yes
+SE0000737049,AXFO.ST,Axfood,large,yes
+SE0000202295,BEIA-B.ST,Beijer Alma B,mid,yes
+SE0000310872,BEIJ-B.ST,Beijer Ref B,mid,yes
+SE0006593919,AZN.ST,AstraZeneca,large,yes
+SE0007158788,VITR.ST,Vitrolife,mid,yes
+SE0010100958,SWMA.ST,Swedish Match,large,yes
+SE0011166019,SOBI.ST,Swedish Orphan Biovitrum,mid,yes
+SE0009922164,DOM.ST,Dometic,mid,yes
+SE0009554454,LOOMIS.ST,Loomis,mid,yes
+SE0011166207,SINCH.ST,Sinch,mid,yes
+SE0010413278,BILL.ST,Billerud,mid,yes
+SE0017767492,HOLM-B.ST,Holmen B,mid,yes
+SE0000170306,HUSQ-B.ST,Husqvarna B,large,yes
+SE0014401019,WALL-B.ST,Wallenstam B,mid,yes
+SE0007074281,FABG.ST,Fabege,mid,yes
+SE0007100599,CAST.ST,Castellum,mid,yes
+SE0011166033,BALD-B.ST,Balder B,mid,yes
+SE0009554454,DIOS.ST,Diös Fastigheter,mid,yes
+SE0014808870,PNDX-B.ST,Pandox B,mid,yes
+SE0000242455,SAGA-B.ST,Sagax B,mid,yes

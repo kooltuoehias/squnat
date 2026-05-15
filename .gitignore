@@ -1,0 +1,24 @@
+# Raw FI data (76 MB — download separately from Finansinspektionen; see README)
+data/transactions.json
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ad-hoc analysis files in root
+/*.csv

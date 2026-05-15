@@ -1,0 +1,40 @@
+name: Weekly Scanner
+
+on:
+  # Auto-run every Friday at 17:30 UTC = 19:30 CEST / 18:30 CET (1h after Stockholm close)
+  schedule:
+    - cron: '30 17 * * 5'
+  # Manual trigger from iPad GitHub app → Actions → Run workflow
+  workflow_dispatch:
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run weekly scanner
+        id: scan
+        run: |
+          set -o pipefail
+          python scripts/weekly_scanner.py 2>&1 | tee /tmp/weekly_output.txt
+          echo "exit_code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Write step summary
+        if: always()
+        run: |
+          echo "## Weekly Signal Scanner" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          cat /tmp/weekly_output.txt >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
